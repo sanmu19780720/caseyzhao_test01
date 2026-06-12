@@ -1,6 +1,6 @@
 # AI Collaboration Platform (caseyzhao_test01)
 
-本仓库是 **AI 协作平台控制仓库**，不是 RFID 业务系统代码仓库。
+本仓库是 **AI 协作平台控制仓库**。
 
 它用于搭建一套由 **一台 MacBook Air + 三台 Mac mini** 组成的 AI 协作开发平台，并以 GitHub 作为协作中心，保存平台规则、Agent 身份、任务模板、Issue/PR 模板、分支约定、测试策略和协作记录。
 
